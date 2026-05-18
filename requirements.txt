@@ -1,0 +1,27 @@
+# ── Web framework ─────────────────────────────────────────────────────────────
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+
+# ── HTTP client (for Ollama API calls) ────────────────────────────────────────
+httpx==0.27.0
+
+# ── Image handling ────────────────────────────────────────────────────────────
+Pillow==10.3.0
+
+# ── OCR — choose one or both ──────────────────────────────────────────────────
+# Tesseract wrapper (requires Tesseract binary installed on the system)
+pytesseract==0.3.10
+
+# EasyOCR (pure Python, no system binary needed; heavier download ~500 MB)
+# Uncomment if you prefer EasyOCR or Tesseract is unavailable:
+# easyocr==1.7.1
+
+# ── Utilities ─────────────────────────────────────────────────────────────────
+python-multipart==0.0.9   # Required for FastAPI file uploads
+python-dotenv==1.0.1      # Load .env config
+pydantic==2.7.1           # Data validation (bundled with FastAPI but pinned for safety)
+
+# Voice input (Whisper)
+faster-whisper==1.0.3
+soundfile==0.12.1
+scipy==1.13.1
